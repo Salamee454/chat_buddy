@@ -19,7 +19,7 @@ class MyApp extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final thememode = ref.watch(themeprovider);
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'yaaaaaaaaa',
       theme: lightMode,
       darkTheme: darkMode,
       themeMode: thememode,
